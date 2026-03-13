@@ -1,0 +1,17 @@
+[
+    {
+        "title": "Movie A",
+        "year": 2020,
+        "rating": 7.5
+    },
+    {
+        "title": "Movie B",
+        "year": 2021,
+        "rating": 8.2
+    },
+    {
+        "title": "Movie C",
+        "year": 2019,
+        "rating": 6.8
+    }
+]
